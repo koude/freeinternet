@@ -1,9 +1,9 @@
 [AutoProxy 0.2.9]
-! Checksum: B+pukUJsG8cHACpSKTZn9Q
+! Checksum: /8bUZ3+GzToPsCPXQbbmgg
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: Fri, 27 Nov 2026 10:49:03 +0000
+! Last Modified: Fri, 18 Dec 2026 13:58:24 +0000
 !
 ! HomePage: https://github.com/gfwlist/gfwlist
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -303,6 +303,7 @@
 ||r-pool.net
 ||w-pool.com
 !----------------------IDN----------------------
+||xn--tiq30f9x7a5ym3tz.com
 ||xn--kcrv3utim32hx9f6qe.com
 ||xn--1jqvh729avzfcy2d8ummib.com
 ||xn--9iqy04a7fi01l.com
@@ -1468,6 +1469,7 @@ iipdigital.usembassy.gov
 !--boxun.azurewebsites.net doesn't exist.
 ||boxun*.azurewebsites.net
 !--------------------BB-------------------------
+||buygpt.pro
 ||boylove.cc
 ||blue-plus.net
 ||briarproject.org
@@ -1639,6 +1641,7 @@ iipdigital.usembassy.gov
 ||bwh1.net
 ||bypasscensorship.org
 !--------------------CC-------------------------
+||cohere.com
 ||cnyes.com
 ||cmoney.tw
 ||cmmedia.com.tw
@@ -2013,6 +2016,7 @@ iipdigital.usembassy.gov
 ||dynawebinc.com
 ||dysfz.cc
 !--------------------EE-------------------------
+||ehgt.org
 ||e-info.org.tw
 ||movie.eroterest.net
 ||edigest.hk
@@ -2533,6 +2537,7 @@ iipdigital.usembassy.gov
 ||hypothes.is
 ||ebook.hyread.com.tw
 !--------------------II-------------------------
+||itsacg.com
 ||ipac.global
 ||infosec.exchange
 ||investing.com
@@ -2858,6 +2863,7 @@ iipdigital.usembassy.gov
 ||lzmtnews.org
 ||leonardo.ai
 !--------------------MM-------------------------
+||mobilism.org
 ||my-formosa.com.tw
 ||moneynet.com.tw
 ||master-insight.com
@@ -3033,6 +3039,7 @@ iipdigital.usembassy.gov
 ||mypopescu.com
 ||myspacecdn.com
 !--------------------NN-------------------------
+||nhentai.com
 ||nextapple.com
 ||njavtv.com
 ||njav.tv
@@ -3415,6 +3422,7 @@ iipdigital.usembassy.gov
 ||pximg.net
 ||python.com.tw
 !--------------------QQ-------------------------
+||qgcmz.com
 ||qingse.one
 ||qobuz.com
 ||quakemachinex.com
@@ -3825,7 +3833,6 @@ iipdigital.usembassy.gov
 ||token.im
 ||tokenlon.im
 ||tokenplus.app
-@@||*.tokenplus.app
 ||tardigrade.io
 ||torrentgalaxy.to
 ||tomp3.cc
@@ -4245,6 +4252,7 @@ iipdigital.usembassy.gov
 ||vrporn.com
 ||vtunnel.com
 !--------------------WW-------------------------
+||waifulabs.com
 ||womany.net
 ||wallhaven.cc
 ||wtfpass.com
